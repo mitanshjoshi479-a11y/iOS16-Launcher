@@ -1,23 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#000000">
+    android:background="#0A84FF">
 
-    <!-- HOME SCREEN -->
+    <!-- HOME -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical"
-        android:padding="16dp">
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="8dp">
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="9:41"
-            android:textColor="#FFFFFF"
-            android:textSize="28sp"
-            android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:id="@+id/clockTop" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="9:41" android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" />
+            <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📶  📡  🔋 100%" android:textColor="#FFFFFF" android:textSize="14sp" />
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Search" android:textColor="#FFFFFF" android:background="#55FFFFFF" android:padding="8dp" android:layout_marginTop="12dp" android:layout_gravity="center" android:minWidth="200dp" android:gravity="center" android:id="@+id/searchBar" />
 
         <GridView
             android:id="@+id/appGrid"
@@ -25,110 +29,74 @@
             android:layout_height="0dp"
             android:layout_weight="1"
             android:numColumns="4"
-            android:verticalSpacing="16dp"
-            android:horizontalSpacing="16dp"
-            android:gravity="center" />
+            android:verticalSpacing="18dp"
+            android:horizontalSpacing="10dp"
+            android:layout_marginTop="16dp" />
 
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="●  ○" android:textColor="#FFFFFF" android:layout_gravity="center" />
+
+        <!-- DOCK -->
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal">
+            android:layout_height="76dp"
+            android:orientation="horizontal"
+            android:background="#44FFFFFF"
+            android:padding="8dp"
+            android:gravity="center">
+            <TextView android:id="@+id/dockPhone" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:gravity="center" android:text="📞" android:textSize="32sp" android:background="#34C759" />
+            <TextView android:id="@+id/dockSafari" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:gravity="center" android:text="🧭" android:textSize="32sp" android:background="#FFFFFF" android:layout_marginLeft="8dp" />
+            <TextView android:id="@+id/dockMsg" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:gravity="center" android:text="💬" android:textSize="32sp" android:background="#34C759" android:layout_marginLeft="8dp" />
+            <TextView android:id="@+id/dockMusic" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:gravity="center" android:text="🎵" android:textSize="32sp" android:background="#FA2D48" android:layout_marginLeft="8dp" />
+        </LinearLayout>
 
-            <Button
-                android:id="@+id/btnCC"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="Control Center" />
-
-            <Button
-                android:id="@+id/btnNotif"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="Notifs" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="6dp">
+            <Button android:id="@+id/btnNotif" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="↓ Notifications" android:textSize="11sp" />
+            <Button android:id="@+id/btnCC" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:text="Control Center ↓" android:textSize="11sp" />
         </LinearLayout>
     </LinearLayout>
 
     <!-- LOCK SCREEN -->
-    <LinearLayout
-        android:id="@+id/lockScreen"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical"
-        android:gravity="center"
-        android:background="#111111"
-        android:visibility="gone">
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Monday, 21 Dec"
-            android:textColor="#FFFFFF"
-            android:textSize="18sp" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="12:00"
-            android:textColor="#FFFFFF"
-            android:textSize="72sp"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/btnUnlock"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Swipe to Unlock" />
+    <LinearLayout android:id="@+id/lockScreen" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:background="#0A84FF" android:visibility="visible">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Monday, 21 December" android:textColor="#FFFFFF" android:textSize="18sp" />
+        <TextView android:id="@+id/lockClock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12:00" android:textColor="#FFFFFF" android:textSize="80sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔔  WhatsApp - 1 new message" android:textColor="#FFFFFF" android:background="#55FFFFFF" android:padding="10dp" android:layout_marginTop="20dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔋  Charging  •  📶" android:textColor="#FFFFFF" android:layout_marginTop="20dp" />
+        <Button android:id="@+id/btnUnlock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Swipe Up to Unlock  ↑" android:layout_marginTop="40dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:layout_marginTop="60dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔦" android:textSize="28sp" android:padding="16dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📷" android:textSize="28sp" android:padding="16dp" />
+        </LinearLayout>
     </LinearLayout>
 
     <!-- CONTROL CENTER -->
-    <LinearLayout
-        android:id="@+id/controlCenter"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical"
-        android:gravity="center"
-        android:background="#AA000000"
-        android:visibility="gone">
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Control Center"
-            android:textColor="#FFFFFF"
-            android:textSize="24sp"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/btnClose"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Close" />
+    <LinearLayout android:id="@+id/controlCenter" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#CC000000" android:visibility="gone" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Control Center" android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" />
+        <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:columnCount="2" android:layout_marginTop="20dp">
+            <Button android:id="@+id/tglWifi" android:layout_width="0dp" android:layout_height="64dp" android:layout_columnWeight="1" android:text="📶 WiFi\nON" />
+            <Button android:id="@+id/tglBt" android:layout_width="0dp" android:layout_height="64dp" android:layout_columnWeight="1" android:text="🔵 Bluetooth\nON" />
+            <Button android:id="@+id/tglAirplane" android:layout_width="0dp" android:layout_height="64dp" android:layout_columnWeight="1" android:text="✈️ Airplane\nOFF" />
+            <Button android:id="@+id/tglDnd" android:layout_width="0dp" android:layout_height="64dp" android:layout_columnWeight="1" android:text="🌙 Do Not Disturb\nOFF" />
+        </GridLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Brightness" android:textColor="#FFFFFF" android:layout_marginTop="20dp" />
+        <SeekBar android:id="@+id/brightnessBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="80" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Volume" android:textColor="#FFFFFF" android:layout_marginTop="12dp" />
+        <SeekBar android:id="@+id/volumeBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="60" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="20dp">
+            <Button android:id="@+id/btnFlash" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="🔦 Flash" />
+            <Button android:id="@+id/btnCalc" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="🧮 Calc" />
+            <Button android:id="@+id/btnCam" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="📷 Cam" />
+        </LinearLayout>
+        <Button android:id="@+id/btnClose" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Close  ✕" android:layout_marginTop="30dp" />
     </LinearLayout>
 
     <!-- NOTIFICATION SHADE -->
-    <LinearLayout
-        android:id="@+id/notifShade"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical"
-        android:gravity="center"
-        android:background="#AA000000"
-        android:visibility="gone">
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Notifications"
-            android:textColor="#FFFFFF"
-            android:textSize="24sp" />
-
-        <Button
-            android:id="@+id/btnCloseNotif"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Close" />
+    <LinearLayout android:id="@+id/notifShade" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#CC000000" android:visibility="gone" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Notification Center" android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="📩  WhatsApp\nHey! How are you? • 2m ago" android:textColor="#FFFFFF" android:background="#33FFFFFF" android:padding="14dp" android:layout_marginTop="20dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="📧  Gmail\nYour order has shipped • 15m ago" android:textColor="#FFFFFF" android:background="#33FFFFFF" android:padding="14dp" android:layout_marginTop="10dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="📸  Instagram\nSomeone liked your photo • 1h ago" android:textColor="#FFFFFF" android:background="#33FFFFFF" android:padding="14dp" android:layout_marginTop="10dp" />
+        <Button android:id="@+id/btnClearNotif" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Clear All" android:layout_marginTop="16dp" />
+        <Button android:id="@+id/btnCloseNotif" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Close  ✕" android:layout_marginTop="30dp" />
     </LinearLayout>
 
 </FrameLayout>
