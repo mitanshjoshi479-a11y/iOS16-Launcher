@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/wallpaper">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="14dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:id="@+id/clockTop" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3:03" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" />
+            <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📶  🔋" android:textColor="#FFFFFF" android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="110dp" android:orientation="horizontal" android:background="@drawable/cc_card" android:padding="14dp" android:layout_marginTop="12dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Jaipur" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="109°" android:textColor="#FFFFFF" android:textSize="36sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="☀️ Sunny" android:textColor="#FFFFFF" android:textSize="12sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="right">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📹" android:textSize="28sp" android:background="@drawable/rounded_bg" android:padding="8dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FaceTime" android:textColor="#FFFFFF" android:textSize="11sp" android:layout_marginTop="4dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <GridView android:id="@+id/appGrid" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:numColumns="4" android:verticalSpacing="14dp" android:horizontalSpacing="8dp" android:layout_marginTop="14dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="●  ○  ○" android:textColor="#FFFFFF" android:layout_gravity="center" android:textSize="12sp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="78dp" android:orientation="horizontal" android:background="@drawable/dock_bg" android:padding="10dp" android:gravity="center" android:layout_marginTop="8dp">
+            <TextView android:id="@+id/dockPhone" android:layout_width="0dp" android:layout_height="58dp" android:layout_weight="1" android:gravity="center" android:text="📞" android:textSize="28sp" android:background="@drawable/rounded_bg" />
+            <TextView android:id="@+id/dockSafari" android:layout_width="0dp" android:layout_height="58dp" android:layout_weight="1" android:gravity="center" android:text="🧭" android:textSize="28sp" android:background="@drawable/rounded_bg" android:layout_marginLeft="8dp" />
+            <TextView android:id="@+id/dockMsg" android:layout_width="0dp" android:layout_height="58dp" android:layout_weight="1" android:gravity="center" android:text="💬" android:textSize="28sp" android:background="@drawable/rounded_bg" android:layout_marginLeft="8dp" />
+            <TextView android:id="@+id/dockMusic" android:layout_width="0dp" android:layout_height="58dp" android:layout_weight="1" android:gravity="center" android:text="🎵" android:textSize="28sp" android:background="@drawable/rounded_bg" android:layout_marginLeft="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/lockScreen" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:background="@drawable/wallpaper" android:visibility="visible">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Monday, 21 December" android:textColor="#FFFFFF" android:textSize="18sp" />
+        <TextView android:id="@+id/lockClock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12:00" android:textColor="#FFFFFF" android:textSize="82sp" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/cc_card" android:padding="14dp" android:layout_margin="20dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WHATSAPP • now" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hey! Check this out" android:textColor="#FFFFFF" android:textSize="15sp" android:layout_marginTop="4dp" />
+        </LinearLayout>
+        <Button android:id="@+id/btnUnlock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Swipe Up to Unlock" android:layout_marginTop="40dp" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/controlCenter" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#B31C1C1E" android:visibility="gone" android:padding="18dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Airtel WiFi" android:textColor="#FFFFFF" android:textSize="14sp" />
+            <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="54% 🔋" android:textColor="#FFFFFF" android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="18dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="150dp" android:layout_weight="1" android:orientation="vertical" android:background="@drawable/cc_card" android:padding="14dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:id="@+id/ccAirplane" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="✈️" android:textSize="22sp" android:background="@drawable/circle_off" />
+                    <TextView android:id="@+id/ccWifi" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="📶" android:textSize="22sp" android:background="@drawable/circle_on" android:layout_marginLeft="10dp" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="12dp">
+                    <TextView android:id="@+id/ccBt" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="🔵" android:textSize="22sp" android:background="@drawable/circle_on" />
+                    <TextView android:id="@+id/ccData" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="📱" android:textSize="22sp" android:background="@drawable/circle_off" android:layout_marginLeft="10dp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="150dp" android:layout_weight="1" android:orientation="vertical" android:background="@drawable/cc_card" android:padding="14dp" android:layout_marginLeft="12dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🎵  Music" android:textColor="#FFFFFF" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Not Playing" android:textColor="#FFFFFF" android:textSize="12sp" android:layout_marginTop="8dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:layout_marginTop="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⏮" android:textColor="#FFFFFF" android:textSize="22sp" />
+                    <TextView android:id="@+id/ccPlay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="▶️" android:textColor="#FFFFFF" android:textSize="28sp" android:paddingLeft="16dp" android:paddingRight="16dp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⏭" android:textColor="#FFFFFF" android:textSize="22sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="12dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="58dp" android:layout_weight="1" android:orientation="horizontal" android:background="@drawable/cc_card" android:gravity="center" android:padding="10dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔒" android:textSize="20sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="  Rotation Lock" android:textColor="#FFFFFF" android:textSize="13sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="58dp" android:layout_weight="1" android:orientation="horizontal" android:background="@drawable/cc_card" android:gravity="center" android:padding="10dp" android:layout_marginLeft="12dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🌙" android:textSize="20sp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="  Focus" android:textColor="#FFFFFF" android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="110dp" android:orientation="horizontal" android:layout_marginTop="12dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:background="@drawable/cc_card" android:gravity="center" android:padding="10dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="☀️" android:textSize="24sp" />
+                <SeekBar android:id="@+id/brightnessBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="70" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Brightness" android:textColor="#FFFFFF" android:textSize="11sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:background="@drawable/cc_card" android:gravity="center" android:padding="10dp" android:layout_marginLeft="12dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔊" android:textSize="24sp" />
+                <SeekBar android:id="@+id/volumeBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="60" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Volume" android:textColor="#FFFFFF" android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="12dp">
+            <TextView android:id="@+id/btnFlash" android:layout_width="0dp" android:layout_height="58dp" android:layout_weight="1" android:gravity="center" android:text="🔦" android:textSize="24sp" android:background="@drawable/cc_card" />
+            <TextView android:id="@+id/btnCalc" android:layout_width="0dp" android:layout_height="58dp" android:layout_weight="1" android:gravity="center" android:text="🧮" android:textSize="24sp" android:background="@drawable/cc_card" android:layout_marginLeft="10dp" />
+            <TextView android:id="@+id/btnCam" android:layout_width="0dp" android:layout_height="58dp" android:layout_weight="1" android:gravity="center" android:text="📷" android:textSize="24sp" android:background="@drawable/cc_card" android:layout_marginLeft="10dp" />
+            <TextView android:id="@+id/btnTimer" android:layout_width="0dp" android:layout_height="58dp" android:layout_weight="1" android:gravity="center" android:text="⏱️" android:textSize="24sp" android:background="@drawable/cc_card" android:layout_marginLeft="10dp" />
+        </LinearLayout>
+
+        <Button android:id="@+id/btnClose" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Close" android:layout_marginTop="16dp" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/notifShade" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#B31C1C1E" android:visibility="gone" android:padding="18dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Notification Center" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/cc_card" android:padding="14dp" android:layout_marginTop="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="💬 WHATSAPP • 2m ago" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hey! How are you?" android:textColor="#FFFFFF" android:textSize="15sp" android:layout_marginTop="4dp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/cc_card" android:padding="14dp" android:layout_marginTop="10dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📧 GMAIL • 15m ago" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Your order has shipped" android:textColor="#FFFFFF" android:textSize="15sp" android:layout_marginTop="4dp" />
+        </LinearLayout>
+        <Button android:id="@+id/btnCloseNotif" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Close" android:layout_marginTop="20dp" />
+    </LinearLayout>
+</FrameLayout>
